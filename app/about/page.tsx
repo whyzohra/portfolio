@@ -110,7 +110,7 @@ export default function AboutPage() {
           {ACHIEVEMENTS.map((achievement) => (
             <article key={achievement.title}>
               <h3>{achievement.title}</h3>
-              <p>{achievement.detail}</p>
+              <p>{achievement.detail} {achievement.url && <a href={achievement.url} target="_blank" rel="noopener noreferrer" className="text-link ltr-content">LeetCode profile ↗</a>}</p>
             </article>
           ))}
         </div>

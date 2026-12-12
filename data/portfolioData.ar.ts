@@ -70,12 +70,10 @@ export const EXPERIENCE: Experience[] = [
     dates: 'الحاضر',
     location: 'جدة، المملكة العربية السعودية',
     primary: true,
-    summary:
-      'أُطلق برنامج يونيكيت بواسطة وادي جدة، ذراع الاستثمار لجامعة الملك عبد العزيز.',
-    description:
-      'أُطلق برنامج يونيكيت بواسطة وادي جدة، ذراع الاستثمار لجامعة الملك عبد العزيز.',
-    responsibilities: [],
-    focus: [],
+    summary: 'ساهمت في تطوير منصة التجارة الإلكترونية لمنتجات جامعة الملك عبدالعزيز عبر بناء واجهة متجر مخصصة، وتصميم البنية الخلفية، وتنفيذ تدفقات قواعد البيانات. شمل العمل المصادقة عبر Google OAuth والتحكم في الوصول حسب الأدوار للعملاء والموظفين والمسؤولين، إلى جانب دعم ترحيل المنصة وتقييم خيارات البنية السحابية.',
+    description: 'ساهمت في تطوير منصة التجارة الإلكترونية لمنتجات جامعة الملك عبدالعزيز عبر بناء واجهة متجر مخصصة، وتصميم البنية الخلفية، وتنفيذ تدفقات قواعد البيانات. شمل العمل المصادقة عبر Google OAuth والتحكم في الوصول حسب الأدوار للعملاء والموظفين والمسؤولين، إلى جانب دعم ترحيل المنصة وتقييم خيارات البنية السحابية.',
+    responsibilities: ['تطوير واجهة متجر مخصصة وبنية خلفية لمنصة منتجات جامعة الملك عبدالعزيز، بما يشمل تدفقات قواعد البيانات.', 'تنفيذ المصادقة عبر Google OAuth والتحكم في الوصول حسب أدوار العملاء والموظفين والمسؤولين.', 'المساهمة في ترحيل المنصة وتقييم خيارات البنية السحابية.'],
+    focus: ['تطوير واجهة متجر مخصصة وبنية خلفية لمنصة منتجات جامعة الملك عبدالعزيز، بما يشمل تدفقات قواعد البيانات.', 'تنفيذ المصادقة عبر Google OAuth والتحكم في الوصول حسب أدوار العملاء والموظفين والمسؤولين.', 'المساهمة في ترحيل المنصة وتقييم خيارات البنية السحابية.'],
   },
   {
     id: '90ways',
@@ -537,6 +535,7 @@ export const ACHIEVEMENTS: Achievement[] = [
     title: 'Guinness World Record',
     detail: 'شاركت في KANZ AI Hackathon، المعترف به رسمياً كأكبر هاكاثون AI في العالم.',
   },
+  { title: 'LeetCode Knight', detail: 'رتبة Knight في البرمجة التنافسية على LeetCode.', url: 'https://leetcode.com/u/Zohra_10/' },
 ];
 
 export const SKILL_CATEGORIES: SkillCategory[] = [
@@ -570,47 +569,64 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 ];
 
 export const CERTIFICATIONS: Certification[] = [
-  { title: 'AWS Cloud Practitioner', issuer: 'Amazon Web Services', tier: 'Primary', group: 'Cloud', issued: 'يوليو 2026' },
-  { title: 'Oracle Database SQL Certified Associate (1Z0-071)', issuer: 'Udemy', tier: 'Primary', group: 'Databases', issued: 'سبتمبر 2024' },
+  { title: 'FCA – Fortinet Certified Associate', issuer: 'Fortinet', category: 'professional', group: 'Cybersecurity', completionStatus: 'completed', source: 'Explicit user confirmation' },
+  { title: 'Fortinet NSE 1 Certified in Cybersecurity', issuer: 'Fortinet', category: 'professional', group: 'Cybersecurity', issued: 'September 2026', expires: 'September 2028', credentialId: '1640751886ZA', completionStatus: 'completed', source: 'LinkedIn profile' },
+  { title: 'Fortinet NSE 2 Certified in Cybersecurity', issuer: 'Fortinet', category: 'professional', group: 'Cybersecurity', issued: 'November 2026', expires: 'November 2028', credentialId: '5322581431ZA', completionStatus: 'completed', source: 'LinkedIn profile' },
+  { title: 'Additional Fortinet NSE credential(s) — title(s) and count require confirmation', issuer: 'Fortinet', category: 'professional', group: 'Cybersecurity', completionStatus: 'completed', source: 'Explicit user confirmation; individual entries not found in accessible profile data' },
+  { title: 'Microsoft professional certification(s) — title(s) and count require confirmation', issuer: 'Microsoft', category: 'professional', group: 'Technology', completionStatus: 'completed', source: 'Explicit user confirmation; individual entries not found in accessible profile data' },
+  { title: 'Defend against cyberthreats with Microsoft Defender XDR', issuer: 'Microsoft', category: 'course', group: 'Cybersecurity', issued: 'October 2026', credentialId: '9690355315667B96', completionStatus: 'completed', source: 'LinkedIn profile' },
+  { title: 'KAUST Academy Artificial Intelligence Specialization', issuer: 'KAUST Academy', category: 'academic', group: 'Artificial Intelligence', completionStatus: 'requires-confirmation', source: 'Requested recovery; no matching credential record found in accessible sources' },
+  { title: 'AWS Certified Cloud Practitioner', issuer: 'Amazon Web Services', category: 'professional', group: 'Cloud', issued: 'July 2026', completionStatus: 'completed', source: 'Portfolio data' },
+  { title: 'Oracle Database SQL Certified Associate 1Z0-071', issuer: 'Udemy', category: 'course', group: 'Databases', issued: 'September 2024', completionStatus: 'completed', source: 'LinkedIn profile' },
   {
     title: 'Microsoft Power BI Data Analyst Specialization',
     issuer: 'Microsoft',
-    tier: 'Additional study',
+    category: 'academic',
     group: 'Data',
     issued: 'يوليو 2024',
     credentialId: 'E9FAH6XDP97F',
+    completionStatus: 'completed',
+    source: 'LinkedIn profile',
   },
   {
     title: 'JPMorgan Chase & Co. – Cybersecurity Job Simulation',
     issuer: 'Forage',
-    tier: 'Primary',
+    category: 'simulation',
     group: 'Cybersecurity',
     issued: 'سبتمبر 2024',
     credentialId: 'FS2yi4nA2os7QBfqC',
+    completionStatus: 'completed',
+    source: 'LinkedIn profile',
   },
-  { title: 'Google Project Management', issuer: 'Coursera', tier: 'Additional study', group: 'Professional', credentialId: '3TU9Q8A6V3KD' },
+  { title: 'Google Project Management', issuer: 'Coursera', category: 'course', group: 'Professional', credentialId: '3TU9Q8A6V3KD', completionStatus: 'completed', source: 'Portfolio data' },
   {
     title: 'The Data Science Course: Complete Data Science Bootcamp 2024',
     issuer: 'Udemy',
-    tier: 'Additional study',
+    category: 'course',
+    completionStatus: 'completed',
+    source: 'Portfolio data',
     group: 'Data',
     issued: 'فبراير 2024',
   },
   {
     title: 'Google Cybersecurity Certifications',
     issuer: 'Coursera',
-    tier: 'Primary',
+    category: 'professional',
     group: 'Cybersecurity',
     issued: 'أكتوبر 2023',
     credentialId: '2LGDXS8NHPEA',
+    completionStatus: 'completed',
+    source: 'LinkedIn profile',
   },
   {
     title: 'Google Certified Fundamentals of Digital Marketing',
     issuer: 'Google Digital Garage',
-    tier: 'Additional study',
+    category: 'course',
     group: 'Professional',
     issued: 'يوليو 2022',
     credentialId: 'KDY 4LN AJ9',
+    completionStatus: 'completed',
+    source: 'Portfolio data',
   },
 ];
 

@@ -113,15 +113,20 @@ export interface Education {
 export interface Certification {
   title: string;
   issuer: string;
-  tier: 'Primary' | 'Additional study';
+  category: 'professional' | 'course' | 'academic' | 'simulation';
   group?: string;
   issued?: string;
+  expires?: string;
   credentialId?: string;
+  verificationUrl?: string;
+  completionStatus?: 'completed' | 'requires-confirmation';
+  source?: string;
 }
 
 export interface Achievement {
   title: string;
   detail: string;
+  url?: string;
 }
 
 export interface LeadershipRole {

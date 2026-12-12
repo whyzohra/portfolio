@@ -326,6 +326,12 @@ export const uiAr: UITranslations = {
     achievements: 'الإنجازات',
     technicalSkills: 'المهارات التقنية',
     certifications: 'الشهادات',
+    professionalCertifications: 'الشهادات المهنية',
+    courseCompletions: 'إتمام الدورات',
+    academicSpecializations: 'التخصصات الأكاديمية',
+    jobSimulations: 'المحاكاة الوظيفية',
+    requiresConfirmation: 'التفاصيل بحاجة إلى تأكيد',
+    completed: 'مكتملة',
   },
   notes: {
     eyebrow: 'ملاحظات / فهرس المقالات',

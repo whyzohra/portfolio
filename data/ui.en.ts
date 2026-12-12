@@ -324,6 +324,12 @@ export const uiEn = {
     achievements: 'ACHIEVEMENTS',
     technicalSkills: 'TECHNICAL SKILLS',
     certifications: 'CERTIFICATIONS',
+    professionalCertifications: 'PROFESSIONAL CERTIFICATIONS',
+    courseCompletions: 'COURSE COMPLETIONS',
+    academicSpecializations: 'ACADEMIC SPECIALIZATIONS',
+    jobSimulations: 'JOB SIMULATIONS',
+    requiresConfirmation: 'details require confirmation',
+    completed: 'completed',
   },
   notes: {
     eyebrow: 'NOTES / ARTICLE INDEX',
